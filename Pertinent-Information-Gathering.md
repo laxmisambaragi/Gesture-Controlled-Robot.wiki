@@ -32,4 +32,9 @@ doi:10.1007/978-3-319-22879-2_53.
 
 [4] Thinh, Nguyen Truong, et al. “Gait of Quadruped Robot and Interaction Based on Gesture
 
+[5]https://www.instructables.com/Gesture-controlled-robot-using-Arduino/
 
+### Video links:
+https://youtu.be/rejZmqRrKMc
+
+https://youtu.be/fXgOd7UtYxg
