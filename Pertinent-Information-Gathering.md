@@ -14,7 +14,7 @@
 |SL.NO| Components or Parts used | |Mechanism/working Principle Identified |Links |
 |-----|--------------------------|-|-----------------------------------------|------|
 ||MEHANICAL|ELECTRONICS||||
-|1.||||||
+|1.|||||https://circuitdigest.com/microcontroller-projects/accelerometer-based-hand-gesture-controlled-robot-using-arduino|
 |2.||||||
 
 
