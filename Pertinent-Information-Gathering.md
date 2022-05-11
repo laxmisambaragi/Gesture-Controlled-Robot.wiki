@@ -14,7 +14,22 @@
 |SL.NO| Components or Parts used | |Mechanism/working Principle Identified |Links |
 |-----|--------------------------|-|-----------------------------------------|------|
 ||MEHANICAL|ELECTRONICS||||
-|1.|Chassis, Wheels,DC motor|Accelerometer, Arduino-based ATmega328P microcontroller (MCU), radio frequency (RF)-based wireless control and encoder.| Works on the principle of accelerometer which records hand movements and sends that data to the comparator which assigns proper voltage levels to the recorded movements.|https://circuitdigest.com/microcontroller-projects/accelerometer-based-hand-gesture-controlled-robot-using-arduino|
+|1.|Chassis,Motor Driver L293D, Wheels,DC motor|Arduino UNO,DC Motors,Accelerometer,HT12D,HT12E,RF Pair,Motor Driver L293D,9 Volt Battery,Battery Connector,USB cable,Robot Chasis.| Works on the principle of accelerometer which records hand movements and sends that data to the comparator which assigns proper voltage levels to the recorded movements.|https://circuitdigest.com/microcontroller-projects/accelerometer-based-hand-gesture-controlled-robot-using-arduino|
 |2.|Chassis, Wheels,DC motor|Accelerometer, Arduino-based ATmega328P microcontroller (MCU), radio frequency (RF)-based wireless control and encoder|robot is controlled by clapping or through simple gestures|https://www.electronicsforu.com/electronics-projects/build-clap-gesture-controlled-robot|
+
+
+### References:
+[1] EE Times, ‘March of the Touchless User Interfaces’, 2017. [Online]. Available:
+https://www.eetimes.com/author.asp?section_id=36&doc_id=1331859.
+
+[2] Semantic Scholar, ‘Touchless User Interface Utilizing Several Types of Sensing Technology’,
+2014. [Online]. Available:
+https://pdfs.semanticscholar.org/cf18/3eab584d0bd8971afa81f8ab5da40ca9913f.pdf.
+
+[3] Chen, Sunjie, et al. “Hand Gesture Based Robot Control System Using Leap Motion.”
+Intelligent Robotics and Applications Lecture Notes in Computer Science, 2015, pp. 581–591.,
+doi:10.1007/978-3-319-22879-2_53.
+
+[4] Thinh, Nguyen Truong, et al. “Gait of Quadruped Robot and Interaction Based on Gesture
 
 
