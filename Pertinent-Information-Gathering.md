@@ -14,7 +14,7 @@
 |SL.NO| Components or Parts used | |Mechanism/working Principle Identified |Links |
 |-----|--------------------------|-|-----------------------------------------|------|
 ||MEHANICAL|ELECTRONICS||||
-|1.|hhi|yuy| Accelerometer which records hand movements and sends that data to the comparator which assigns proper voltage levels to the recorded movements.|https://circuitdigest.com/microcontroller-projects/accelerometer-based-hand-gesture-controlled-robot-using-arduino|
+|1.|hhi|yuy| Works on the principle of accelerometer which records hand movements and sends that data to the comparator which assigns proper voltage levels to the recorded movements.|https://circuitdigest.com/microcontroller-projects/accelerometer-based-hand-gesture-controlled-robot-using-arduino|
 |2.||||||
 
 
