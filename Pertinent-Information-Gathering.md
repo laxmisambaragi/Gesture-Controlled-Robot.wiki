@@ -1,4 +1,7 @@
-# Pertinent Information Gathering
+
+#    Pertinent Information Gathering
+
+ ### TEAM INFORMATION
 |Sl.No| Student Name | Student USN| Roll No. | E-mail| Contact No.|
 |-----|--------------|------------|----------|-------|------------|
 |1.| Rajat Singh Jakhar | 01fe21bcs129| 1016 |01fe21bcs129@kletech.ac.in| 7082893929| 
