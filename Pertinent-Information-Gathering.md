@@ -15,6 +15,6 @@
 |-----|--------------------------|-|-----------------------------------------|------|
 ||MEHANICAL|ELECTRONICS||||
 |1.|hhi|yuy| Works on the principle of accelerometer which records hand movements and sends that data to the comparator which assigns proper voltage levels to the recorded movements.|https://circuitdigest.com/microcontroller-projects/accelerometer-based-hand-gesture-controlled-robot-using-arduino|
-|2.|||robot is controlled by clapping or through simple gestures||https://www.electronicsforu.com/electronics-projects/build-clap-gesture-controlled-robot|
+|2.|drd|ugu|robot is controlled by clapping or through simple gestures||https://www.electronicsforu.com/electronics-projects/build-clap-gesture-controlled-robot|
 
 
