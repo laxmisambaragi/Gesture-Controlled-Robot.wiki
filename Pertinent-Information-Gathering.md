@@ -14,8 +14,7 @@
 |SL.NO| Components or Parts used | |Mechanism/working Principle Identified |Links |
 |-----|--------------------------|-|-----------------------------------------|------|
 ||MEHANICAL|ELECTRONICS||||
-|1.|chassis, wheels,
-|accelerometer, Arduino-based ATmega328P microcontroller (MCU), radio frequency (RF)-based wireless control and encoder.| Works on the principle of accelerometer which records hand movements and sends that data to the comparator which assigns proper voltage levels to the recorded movements.|https://circuitdigest.com/microcontroller-projects/accelerometer-based-hand-gesture-controlled-robot-using-arduino|
-|2.|drd|ugu|robot is controlled by clapping or through simple gestures|https://www.electronicsforu.com/electronics-projects/build-clap-gesture-controlled-robot|
+|1.|Chassis, Wheels,DC motor|Accelerometer, Arduino-based ATmega328P microcontroller (MCU), radio frequency (RF)-based wireless control and encoder.| Works on the principle of accelerometer which records hand movements and sends that data to the comparator which assigns proper voltage levels to the recorded movements.|https://circuitdigest.com/microcontroller-projects/accelerometer-based-hand-gesture-controlled-robot-using-arduino|
+|2.|Chassis, Wheels,DC motor|Accelerometer, Arduino-based ATmega328P microcontroller (MCU), radio frequency (RF)-based wireless control and encoder|robot is controlled by clapping or through simple gestures|https://www.electronicsforu.com/electronics-projects/build-clap-gesture-controlled-robot|
 
 
